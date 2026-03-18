@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Per te</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Intro -->
+    <div class="container">
+        <h1 id="title"></h1>
+        <p id="subtitle"></p>
+
+        <button onclick="nextStep()">Iniziare 💌</button>
+    </div>
+
+    <!-- Section 1 -->
+    <div id="section1" class="hidden">
+        <h2>Sai qualcosa? 😊</h2>
+        <button onclick="showLove()">Clicca per scoprirlo</button>
+        <p id="loveText" class="hidden">Mi manchi più di quanto le parole possano esprimere 💖</p>
+    </div>
+
+    <!-- Section 2 -->
+    <div id="section2" class="hidden">
+        <h2>Alcune cose che mi ricordano te 📸</h2>
+        <img src="BG.jpg" class="photo">
+        <img src="espeon.jpg" class="photo">
+    </div>
+
+    <!-- Final Section -->
+    <div id="final" class="hidden">
+        <h2>Un'ultima cosa... 💌</h2>
+        <button onclick="showFinal()">Open it</button>
+
+        <p id="finalMessage" class="hidden">
+            So che ci conosciamo solo da scuola e che dal ballo di fine anno non ci siamo visti molto, ma in questi ultimi giorni/settimane 
+            ho sorriso tantissimo e mi sento di nuovo come un bambino. Mi pentirò sempre di non averti scritto prima, quando ero ancora in Svizzera. 
+            Forse sarei rimasto un po’ di più se ti avessi avuta al mio fianco a farmi ridere tutto il giorno, ahahah.
+
+Comunque, ti sono davvero grato per avermi reso ancora più felice di quanto non fossi già. Ogni giorno mi sveglio e il primo pensiero sei tu, e non vedo l’ora di scriverti. 
+Non vedo l’ora che arrivi luglio per poter rivedere la mia bellissima ragazza.
+
+Per ora mi fermo qui, perché se iniziassi a scrivere tutto quello che amo di te non finirei più e non voglio annoiarti, ahahah.
+
+Ah, quasi dimenticavo… non so se lo sai, ma ho una cotta per te. ❤️
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
